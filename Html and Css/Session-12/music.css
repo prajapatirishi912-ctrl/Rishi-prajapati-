@@ -1,0 +1,135 @@
+
+/* Basic Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #141e30, #243b55);
+}
+
+/* Main Container */
+.artist-container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+/* Artist Card */
+.artist-card {
+    background-color: white;
+    max-width: 400px;
+    width: 100%;
+    padding: 35px;
+    text-align: center;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    animation: fadeIn 1s ease;
+}
+
+/* Profile Image */
+.artist-image {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid #6c63ff;
+    margin-bottom: 20px;
+}
+
+/* Artist Name */
+.artist-card h1 {
+    font-size: 28px;
+    font-weight: bold;
+    color: #222;
+}
+
+.artist-card h5 {
+    color: #6c63ff;
+    margin-bottom: 15px;
+}
+
+/* Biography */
+.bio {
+    color: #666;
+    line-height: 1.7;
+    font-size: 15px;
+    margin-bottom: 25px;
+}
+
+/* Social Buttons */
+.social-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.social-btn {
+    padding: 12px;
+    border-radius: 8px;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.social-btn i {
+    margin-right: 8px;
+    font-size: 18px;
+}
+
+/* Button Colors */
+.instagram {
+    background-color: #e1306c;
+}
+
+.youtube {
+    background-color: #ff0000;
+}
+
+.spotify {
+    background-color: #1db954;
+}
+
+/* Hover Effect */
+.social-btn:hover {
+    transform: scale(1.05);
+    color: white;
+    opacity: 0.85;
+}
+
+/* Animation */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Mobile Responsive */
+@media (max-width: 480px) {
+
+    .artist-card {
+        padding: 25px 20px;
+    }
+
+    .artist-card h1 {
+        font-size: 24px;
+    }
+
+    .artist-image {
+        width: 120px;
+        height: 120px;
+    }
+
+}

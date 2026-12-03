@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bookmyshow Movie Details</title>
+        <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f5f5f5;
+            color: #222;
+            margin: 0;
+            padding: 20px;
+            transition: 0.3s;
+        }
+
+        header {
+            background-color: #e91e63;
+            color: white;
+            padding: 20px;
+            text-align: center;
+            border-radius: 10px;
+        }
+
+        .movie-card {
+            background-color: white;
+            padding: 20px;
+            margin: 25px auto;
+            max-width: 500px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        button {
+            background-color: #e91e63;
+            color: white;
+            border: none;
+            padding: 12px 20px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        button:hover {
+            background-color: #c2185b;
+        }
+
+        body.dark-mode {
+            background-color: #121212;
+            color: white;
+        }
+
+        body.dark-mode .movie-card {
+            background-color: #242424;
+            color: white;
+        }
+
+        body.dark-mode header {
+            background-color: #333;
+        }
+    </style>
+</head>
+<body>
+    <header >
+        <h2>Movie Title: Inception</h2>
+        </header>
+        <div class="movie-card">
+        <p><strong>Scinetic</strong> Action,comdeysci-fi</p>
+        <p><strong>Rating</strong>: 8.8/10</p>
+        <p><strong>Duration</strong>: 148 minutes</p>
+        <P>
+            <strong>Description</strong>: A thief who steals corporate secrets through the use of dream-sharing 
+            technology is given the inverse task of planting an idea into the mind of a C.E.O.
+        </P>
+
+        <button type ="button">Book Now</button>
+        </div>
+
+        <div style="text-align: center; margin-top: 20px;">
+            <button type="button" onclick="toggleMode()">
+                Switch to Dark Mode
+            </button>
+        </div>
+         <script>
+        function toggleMode() {
+            document.body.classList.toggle("dark-mode");
+        }
+    </script>
+</body>
+</html>

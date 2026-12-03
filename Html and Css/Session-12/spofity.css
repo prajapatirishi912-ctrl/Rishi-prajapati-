@@ -1,0 +1,37 @@
+
+body {
+    background-color: #f2f5f2;
+    font-family: Arial, sans-serif;
+}
+
+/* Playlist Card */
+.playlist-card {
+    border: none;
+    border-radius: 15px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+/* Playlist Image */
+.playlist-card img {
+    height: 220px;
+    object-fit: cover;
+}
+
+/* Hover Effect */
+.playlist-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* Button */
+.btn-success {
+    background-color: #1db954;
+    border: none;
+    padding: 10px 25px;
+    font-weight: bold;
+}
+
+.btn-success:hover {
+    background-color: #168b40;
+}

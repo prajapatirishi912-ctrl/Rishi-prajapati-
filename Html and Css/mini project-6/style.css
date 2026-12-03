@@ -1,0 +1,197 @@
+
+/* General */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f5f9;
+}
+
+/* Profile Section */
+.profile-section {
+    background: linear-gradient(135deg, #141e30, #4527a0);
+    color: white;
+    padding: 50px 20px;
+}
+
+.avatar {
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+    border: 4px solid white;
+    object-fit: cover;
+}
+
+/* Gaming Buttons */
+.gaming-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.game-btn {
+    padding: 12px 25px;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.game-btn:hover {
+    color: white;
+    transform: translateY(-5px);
+}
+
+.twitch {
+    background: #9146ff;
+}
+
+.discord {
+    background: #5865f2;
+}
+
+.steam {
+    background: #171a21;
+}
+
+/* Form */
+.form-section {
+    max-width: 750px;
+    margin-top: 50px;
+}
+
+.form-card {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+}
+
+/* Input Icons */
+.input-group-text {
+    width: 50px;
+    justify-content: center;
+    color: white;
+    font-size: 20px;
+}
+
+.spotify {
+    background: #1db954;
+}
+
+.youtube {
+    background: #ff0000;
+}
+
+.apple {
+    background: #333;
+}
+
+.instagram {
+    background: #e1306c;
+}
+
+.linkedin {
+    background: #0a66c2;
+}
+
+/* Preview */
+.preview-section {
+    margin-top: 50px;
+    margin-bottom: 60px;
+}
+
+.preview-card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    text-align: center;
+    border-bottom: 5px solid;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.preview-card:hover {
+    transform: translateY(-7px);
+}
+
+.platform-icon {
+    font-size: 35px;
+}
+
+.preview-card h5 {
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+.preview-card p {
+    color: #666;
+}
+
+/* Platform Colors */
+.spotify-card {
+    border-color: #1db954;
+}
+
+.spotify-card .platform-icon {
+    color: #1db954;
+}
+
+.youtube-card {
+    border-color: red;
+}
+
+.youtube-card .platform-icon {
+    color: red;
+}
+
+.apple-card {
+    border-color: #333;
+}
+
+.apple-card .platform-icon {
+    color: #333;
+}
+
+.instagram-card {
+    border-color: #e1306c;
+}
+
+.instagram-card .platform-icon {
+    color: #e1306c;
+}
+
+.linkedin-card {
+    border-color: #0a66c2;
+}
+
+.linkedin-card .platform-icon {
+    color: #0a66c2;
+}
+
+/* Mobile Responsive */
+@media (max-width: 576px) {
+
+    .profile-section {
+        padding: 35px 15px;
+    }
+
+    .profile-section h1 {
+        font-size: 27px;
+    }
+
+    .form-card {
+        padding: 20px;
+    }
+
+    .game-btn {
+        padding: 10px 15px;
+    }
+
+}

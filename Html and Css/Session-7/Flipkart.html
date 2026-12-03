@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flipkart</title>
+    <style>
+        body{
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            background-color: lightskyblue;
+            margin: 0;
+            padding: 20px;
+        }
+        h1{
+            text-align: center;
+            font-weight: bolder;
+            color: black;
+        }
+        .product-container{
+            display: grid;
+            grid-template-columns:repeat(3,1fr);
+            gap: 20px;
+
+        }
+        .product-card{
+            background-color: white;
+            padding: 20px;
+            text-align: center;
+            border-radius: 15px;
+            box-shadow: 0 0 15px lightslategray;
+        }
+        @media (max-width:768px) {
+            .product-container{
+                grid-template-columns:repeat(2,1fr);
+            }
+        }
+        @media (max-width:480px) {
+            .product-container{
+                grid-template-columns:1fr;
+            }
+        }
+        .product-card img{
+            width: 0px;
+            height: 100px;
+            object-fit: contain;
+            margin:0 auto;
+        }
+
+        .product-card h3{
+            font-size: 20px;
+        }
+
+        .price{
+            color: green;
+            font-weight: bold;
+        }
+    </style>
+
+</head>
+<body>
+     <h1>Flipkart Products</h1>
+
+    <div class="product-container">
+
+        <div class="product-card">
+            <img src="mobile].jpg" alt="Mobile">
+            <h3>Smartphone</h3>
+            <p class="price">₹12,999</p>
+        </div>
+
+        <div class="product-card">
+            <img src="laptop.jpg" alt="Laptop">
+            <h3>Laptop</h3>
+            <p class="price">₹45,999</p>
+        </div>
+
+        <div class="product-card">
+            <img src="haedphone.jpg" alt="Headphones">
+            <h3>Headphones</h3>
+            <p class="price">₹1,499</p>
+        </div>
+
+        <div class="product-card">
+            <img src="watch.jpg" alt="Watch">
+            <h3>Smart Watch</h3>
+            <p class="price">₹2,499</p>
+        </div>
+
+        <div class="product-card">
+            <img src="Shoes.jpg" alt="Shoes">
+            <h3>Sports Shoes</h3>
+            <p class="price">₹1,999</p>
+        </div>
+
+        <div class="product-card">
+            <img src="camera.jpg" alt="Camera">
+            <h3>Digital Camera</h3>
+            <p class="price">₹25,999</p>
+        </div>
+
+    </div>
+
+</body>
+</html>

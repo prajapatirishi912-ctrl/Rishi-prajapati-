@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zomato Food Order Form</title>
+</head>
+<body>
+    <h1>Zomato Food Order Form</h1>
+
+    <form >
+         <label for="orderId">Order ID:</label><br>
+        <input type="text" id="orderId" name="orderId"
+               value="ORD12345" disabled>
+        <br><br>        
+
+        <label for="username">Username:</label><br>
+        <input type="text" id="username" name="username"
+         placeholder="Enter your username" required><br><br>
+
+        <label for="food">Select Food Item:</label><br>
+        <select id="food" name="food"  required>
+            <option value="" disabled selected>Select a food item</option>
+            <option value="pizza">Pizza</option>
+            <option value="burger">Burger</option>
+            <option value="pasta">Pasta</option>
+        </select><br><br>
+
+        <label for="quantity">Quantity:</label><br>
+        <input type="number" id="quantity" name="quantity" min="1"  placeholder="Enter quantity" required><br><br>
+
+        <label for="instructions">Delivery Instructions:</label><br>
+        <textarea id="instructions"
+                  name="instructions"
+                  rows="4"
+                  cols="35"
+                  placeholder="Enter delivery instructions"
+                  required></textarea>
+        <br><br>
+
+        
+        <button type="submit">Place Order</button>
+</body>
+</html>

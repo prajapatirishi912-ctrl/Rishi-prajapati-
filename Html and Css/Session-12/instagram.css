@@ -1,0 +1,28 @@
+
+/* Footer */
+footer {
+    background-color: #141e30 !important;
+}
+
+/* Social Icons */
+.social-icon {
+    width: 45px;
+    height: 45px;
+    background-color: #343a40;
+    color: white;
+    border-radius: 50%;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 22px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+/* Hover Effect */
+.social-icon:hover {
+    background-color: #1db954;
+    color: white;
+    transform: translateY(-5px);
+}
+    
